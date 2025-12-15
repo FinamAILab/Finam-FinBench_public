@@ -1,0 +1,48 @@
+bench_name: VLigaBench-ru
+prompt_dir: data/VLigaBench-ru/question.jsonl
+answer_dir: data/VLigaBench-ru/model_answer
+judgment_dir: data/VLigaBench-ru/judgments
+
+model_list:
+  - "gpt-4.1"
+  - "gpt-5"
+
+
+judge_model: gpt-4.1_judgment
+temperature: 0.0
+max_tokens: 32768
+
+reference: null
+
+prompt_template: |
+  You are a scoring assistant for financial questions. I will provide you with a <ground truth> and a <model answer>. Please determine whether the <model answer> has the same meaning as the <ground truth> according to the following rules. If they are consistent, output 1, otherwise output 0.
+
+  <ground truth>
+  {Truth}
+  <ground truth>
+
+  <model answer>
+  {Answer}
+  <model answer>
+
+  ### Rules:
+  1. If the <ground truth> is a numerical value, and the format of the <model answer> is different from that of the <ground truth>, but the numerical values are the same, then it is considered that the meanings are consistent. For example, if the <ground truth> is 0.98 and the <model answer> is 98%, it is considered that the meanings are consistent, return 1.
+  2. If the <ground truth> is a numerical value, and the final result of the <model answer> is consistent with the <ground truth> after rounding, then it is considered that the meanings are consistent. For example, if the <ground truth> is 2 and the <model answer> is 1.98, it is considered that the meanings are consistent, return 1.
+
+  ### Output Format:
+  Make the judgment according to the above rules, and finally put the judgment result 1 or 0 in boxed({{}}), for example, boxed({{1}}) or boxed({{0}})
+
+regex_patterns:
+  - \\boxed\{([01])\}           # \boxed{1}
+  - boxed$$\{\s*([01])\s*\}$$   # boxed({1})
+  - boxed$$\s*([01])\s*$$       # boxed(1)
+  - boxed\{\s*([01])\s*\}       # boxed{1}
+  - boxed\{\{\s*([01])\s*\}\}   # boxed{{1}}
+  - \*\*\s*boxed$$\{\s*([01])\s*\}$$\s*\*\*  # ** boxed({1}) **
+  - \*\*boxed$$\{\s*([01])\s*\}$$\*\*        # **boxed({1})**
+  - \#\#\#\s*boxed$$\{\s*([01])\s*\}$$\s*\#\#\# # ### boxed({1}) ###
+  - boxed\(\{([01])\}\)
+
+
+
+
