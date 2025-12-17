@@ -222,55 +222,55 @@
 ## Результаты ранжирования
 
 **Таблица: `domain_rank_public_benchs`**
-| model                        | rank | model                         | rank | model                         | rank |
-|-----------------------------:|:----:|------------------------------:|:----:|------------------------------:|:----:|
-| gpt-5.2                      | 1.0  | fin-r1-7b-think               | 13.0 | GigaChat3-10B-A1.8B-bf16      | 25.0 |
-| T-pro-it-2.0                 | 2.0  | minimax-m2                    | 14.0 | fin-o1-8b-nothink             | 25.0 |
-| minimax-m1                   | 3.0  | qwen3-8b-think                | 15.0 | gpt-5                         | 27.0 |
-| gpt-4.1                      | 4.0  | llama-3.3-70b                 | 16.0 | llama-3.1-70b                 | 28.0 |
-| qwen3-235-think              | 4.0  | glm-4.5-air                   | 17.0 | fino1-8b-think                | 29.0 |
-| qwen3-32b-think              | 6.0  | deepseek-chat-v3.2            | 18.0 | fino1-8b-nothink              | 30.0 |
-| llama-4-scout                | 7.0  | GigaChat3-702B-A36B-preview   | 19.0 | qwen3-14b-nothink             | 31.0 |
-| qwen3-14b-think              | 8.0  | llama-4-maverick              | 19.0 | qwen3-32b-nothink             | 32.0 |
-| deepseek-r1-think            | 9.0  | fin-r1-7b-nothink             | 21.0 | qwen3-8b-nothink              | 33.0 |
-| glm-4.5                      | 10.0 | glm-4.6                       | 22.0 |                               |      |
-| deepseek-r1-0528-think       | 11.0 | qwen3-235-nothink             | 22.0 |                               |      |
-| mistral-small-3.2            | 12.0 | fin-o1-8b-think               | 24.0 |                               |      |
+| model                        |avg_score| model                         |avg_score| model                         |avg_score|
+|-----------------------------:|:-------:|------------------------------:|:-------:|------------------------------:|:-------:|
+| gpt-5.2                      | 0.8820  | fin-r1-7b-think               | 0.8511  | GigaChat3-10B-A1.8B-bf16      | 0.7988  |
+| T-pro-it-2.0                 | 0.8680  | minimax-m2                    | 0.8433  | fin-o1-8b-nothink             | 0.7904  |
+| minimax-m1                   | 0.8658  | qwen3-8b-think                | 0.8476  | gpt-5                         | 0.7877  |
+| gpt-4.1                      | 0.8632  | llama-3.3-70b                 | 0.8439  | llama-3.1-70b                 | 0.7735  |
+| qwen3-235-think              | 0.8662  | glm-4.5-air                   | 0.8424  | fino1-8b-think                | 0.7485  |
+| qwen3-32b-think              | 0.8618  | deepseek-chat-v3.2            | 0.8390  | fino1-8b-nothink              | 0.7461  |
+| llama-4-scout                | 0.8617  | GigaChat3-702B-A36B-preview   | 0.8402  | qwen3-14b-nothink             | 0.7250  |
+| qwen3-14b-think              | 0.8593  | llama-4-maverick              | 0.8369  | qwen3-32b-nothink             | 0.7345  |
+| deepseek-r1-think            | 0.8591  | fin-r1-7b-nothink             | 0.8229  | qwen3-8b-nothink              | 0.6798  |
+| glm-4.5                      | 0.8544	 | glm-4.6                       | 0.8067  |                               |         |
+| deepseek-r1-0528-think       | 0.8562	 | qwen3-235-nothink             | 0.8110  |                               |         |
+| mistral-small-3.2            | 0.8502	 | fin-o1-8b-think               | 0.8064  |                               |         |
 
 
 
 **Таблица: `exams_like_rank`**
-| model                      | rank | model                       | rank | model                         | rank |
-|---------------------------:|:----:|----------------------------:|:----:|------------------------------:|:----:|
-| gpt-5                      | 1.0  | minimax-m1                  | 13.0 | llama-3.1-70b                 | 25.0 |
-| gpt-5.2                    | 2.0  | gpt-4.1                     | 14.0 | mistral-small-3.2             | 26.0 |
-| glm-4.5                    | 3.0  | qwen3-235-nothink           | 15.0 | fin-o1-8b-nothink             | 27.0 |
-| deepseek-r1-think          | 4.0  | deepseek-chat-v3.2          | 16.0 | fin-r1-7b-think               | 28.0 |
-| qwen3-235-think            | 4.0  | qwen3-14b-think             | 17.0 | fin-o1-8b-think               | 29.0 |
-| deepseek-r1-0528-think     | 6.0  | llama-4-scout               | 18.0 | GigaChat3-10B-A1.8B-bf16      | 30.0 |
-| llama-4-maverick           | 7.0  | GigaChat-2-Max              | 19.0 | qwen3-8b-nothink              | 30.0 |
-| glm-4.5-air                | 8.0  | llama-3.3-70b               | 20.0 | fin-r1-7b-nothink             | 32.0 |
-| qwen3-32b-think            | 9.0  | qwen3-8b-think              | 21.0 | fino1-8b-think                | 33.0 |
-| T-pro-it-2.0               | 10.0 | GigaChat3-702B-A36B-preview | 22.0 | fino1-8b-nothink              | 34.0 |
-| glm-4.6                    | 10.0 | qwen3-32b-nothink           | 23.0 |                               |      |
-| minimax-m2                 | 12.0 | qwen3-14b-nothink           | 24.0 |                               |      |
+| model                      |avg_score| model                       |avg_score| model                         |avg_score|
+|---------------------------:|:-------:|----------------------------:|:-------:|------------------------------:|:-------:|
+| gpt-5                      | 0.8700  | minimax-m1                  | 0.7508  | llama-3.1-70b                 | 0.5402  |
+| gpt-5.2                    | 0.8657  | gpt-4.1                     | 0.7050  | mistral-small-3.2             | 0.5471  |
+| glm-4.5                    | 0.8272  | qwen3-235-nothink           | 0.7024  | fin-o1-8b-nothink             | 0.5330  |
+| deepseek-r1-think          | 0.8265  | deepseek-chat-v3.2          | 0.7352  | fin-r1-7b-think               | 0.5133  | 
+| qwen3-235-think            | 0.8292  | qwen3-14b-think             | 0.7152  | fin-o1-8b-think               | 0.5107  |
+| deepseek-r1-0528-think     | 0.8147  | llama-4-scout               | 0.6852  | GigaChat3-10B-A1.8B-bf16      | 0.4697  |
+| llama-4-maverick           | 0.7787  | GigaChat-2-Max              | 0.6547  | qwen3-8b-nothink              | 0.4848  |
+| glm-4.5-air                | 0.7729  | llama-3.3-70b               | 0.6234  | fin-r1-7b-nothink             | 0.4316  |
+| qwen3-32b-think            | 0.7712  | qwen3-8b-think              | 0.6402  | fino1-8b-think                | 0.3791  |
+| T-pro-it-2.0               | 0.7665  | GigaChat3-702B-A36B-preview | 0.6322  | fino1-8b-nothink              | 0.3529  |
+| glm-4.6                    | 0.7606  | qwen3-32b-nothink           | 0.5896  |                               |         |
+| minimax-m2                 | 0.7595  | qwen3-14b-nothink           | 0.5466  |                               |         |
 
 
 **Таблица: `trading_rank`**
-| model                      | rank | model                       | rank | model                         | rank |
-|---------------------------:|:----:|----------------------------:|:----:|------------------------------:|:----:|
-| gpt-5                      | 1.0  | glm-4.5-air                 | 12.0 |                               |      |
-| gpt-5.2                    | 2.0  | minimax-m2                  | 12.0 |                               |      |
-| qwen3-235-think            | 3.0  | glm-4.6                     | 15.0 |                               |      |
-| deepseek-r1-0528-think     | 4.0  | llama-4-maverick            | 16.0 |                               |      |
-| deepseek-r1-think          | 4.0  | qwen3-14b-think             | 17.0 |                               |      |
-| gpt-4.1                    | 6.0  | GigaChat3-702B-A36B-preview | 18.0 |                               |      |
-| claude-sonnet-4.5          | 7.0  | qwen3-14b-nothink           | 19.0 |                               |      |
-| glm-4.5                    | 8.0  | GigaChat3-10B-A1.8B-bf16    | 20.0 |                               |      |
-| qwen3-235-nothink          | 8.0  |                             |      |                               |      |
-| minimax-m1                 | 10.0 |                             |      |                               |      |
-| deepseek-chat-v3.2         | 11.0 |                             |      |                               |      |
-| claude-3.7-sonnet          | 12.0 |                             |      |                               |      |
+| model                      |avg_score| model                       |avg_score| model                         |avg_score|
+|---------------------------:|:-------:|----------------------------:|:-------:|------------------------------:|:-------:|
+| gpt-5                      | 0.8989  | glm-4.5-air                 | 0.7477  |                               |         |
+| gpt-5.2                    | 0.8849  | minimax-m2                  | 0.7324  |                               |         |
+| qwen3-235-think            | 0.8144  | glm-4.6                     | 0.7094  |                               |         |
+| deepseek-r1-0528-think     | 0.7993  | llama-4-maverick            | 0.7183  |                               |         |
+| deepseek-r1-think          | 0.7980  | qwen3-14b-think             | 0.6924  |                               |         |
+| gpt-4.1                    | 0.7753  | GigaChat3-702B-A36B-preview | 0.5708  |                               |         |
+| claude-sonnet-4.5          | 0.7674  | qwen3-14b-nothink           | 0.5131  |                               |         |
+| glm-4.5                    | 0.7734  | GigaChat3-10B-A1.8B-bf16    | 0.4140  |                               |         |
+| qwen3-235-nothink          | 0.7709  |                             |         |                               |         |
+| minimax-m1                 | 0.7478  |                             |         |                               |         |
+| deepseek-chat-v3.2         | 0.7757  |                             |         |                               |         |
+| claude-3.7-sonnet          | 0.7191  |                             |         |                               |         |
 
 
 ## Лицензия
